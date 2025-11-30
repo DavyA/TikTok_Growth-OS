@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Node
+node_modules/
+.next/
+frontend/.next/
+frontend/node_modules/
+
+# Env
+.env
+backend/.env
+.env.local
+frontend/.env.local
+*.log
+
+# Exports
+exports/

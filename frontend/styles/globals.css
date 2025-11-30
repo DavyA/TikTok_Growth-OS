@@ -1,0 +1,24 @@
+:root {
+  color-scheme: dark;
+  background: radial-gradient(circle at 20% 20%, #0b1b2b, #030711 50%);
+  color: #f8fafc;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+p {
+  margin: 0;
+}
